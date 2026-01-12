@@ -1,0 +1,9 @@
+IAM SECURITY AUDIT REPORT
+Generated: 2026-01-12 16:25:04
+=============================================
+
+User: intern_user
+Role: intern
+Severity: HIGH
+Excess Permissions: ['write']
+---------------------------------------------

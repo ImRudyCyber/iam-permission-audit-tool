@@ -1,0 +1,20 @@
+{
+    "users": [
+      {
+        "username": "admin_user",
+        "role": "admin",
+        "permissions": ["read", "write", "delete", "manage_users"]
+      },
+      {
+        "username": "engineer_user",
+        "role": "engineer",
+        "permissions": ["read", "write"]
+      },
+      {
+        "username": "intern_user",
+        "role": "intern",
+        "permissions": ["read", "write"]
+      }
+    ]
+  }
+  
